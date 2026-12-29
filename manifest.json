@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "ZenUI - Dark Mode & Eye Care",
+  "version": "1.0.0",
+  "description": "Smart dark mode, brightness, contrast, and eye-care filter with keyboard shortcuts.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Open ZenUI",
+    "default_icon": { "128": "icon128.png" }
+  },
+  "icons": { "128": "icon128.png" },
+  "background": { "service_worker": "background.js" }
+}
